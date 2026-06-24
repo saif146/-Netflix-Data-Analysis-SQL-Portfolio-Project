@@ -1,0 +1,33 @@
+🎯 Business Objectives
+
+#Business Question
+1. Who are our highest-spending Premium users?
+2. Which new, highly-rated content has recently joined the platform?
+3. Where are users downloading and binge-watching content?
+4. Which verified reviews carry negative sentiment?
+5. Which devices drive the most watch time?
+6. What genres have the highest-rated content?
+7. How is monthly revenue trending by subscription plan?
+8. Which movies are most critically rated by users?
+9. What does a full enriched watch history look like?
+10. Which users have never left a review?
+11. Which recommended movies were never actually watched?
+12. Which movies have the best recommendation click-through rate?
+13. Who spends more than the platform average?
+14. What is the #1 most-watched movie in each country?
+15. Which movies outperform their genre's average IMDb rating?
+16. Who are the top 10 most active users by total watch time?
+17. Which active users are at churn risk (no watch in 30 days)?
+18. What is the sentiment breakdown per genre (pivot)?
+19. What is each user's overall engagement score?
+20. How do movies rank within their genre by watch time?
+21. What does cumulative platform revenue look like over time?
+22. What were each user's previous 2 watched movies?
+23. What is the spend distribution (percentiles) per subscription plan?
+24. What are the top 3 most-watched movies per subscription tier?
+25. What is the month-over-month watch session growth rate?
+26. Which age group watches the most and rates content highest?
+27. Who searched for content but never watched anything related?
+28. Which movies have the highest content completion rate (≥80%)?
+29. How effective are recommendations at converting clicks to watches?
+30. What does each user's full health dashboard look like?
